@@ -176,7 +176,7 @@ npm run verify    # 以上三步 + 产物校验，一条命令跑完
 
 ## 项目合并说明
 
-本仓库已合并并取代 [`self-discipline-forest`](https://github.com/huanweide/self-discipline-forest)（该仓库已归档）。后续维护统一在此进行。
+本仓库已合并并取代 [`self-discipline-forest`](https://github.com/huanweide/forest-focus)（该仓库已归档）。后续维护统一在此进行。
 
 ## 贡献指南
 
@@ -195,8 +195,8 @@ npm run verify    # 以上三步 + 产物校验，一条命令跑完
 - 🎬 字幕/视频 — B站字幕一键提取（零 Key 取官方字幕）：[点此访问](https://github.com/huanweide/bili-subtitle-universal)
 - 📺 实时字幕 — 直播/会议实时字幕：[点此访问](https://github.com/huanweide/live-subtitle)
 - ✂️ 视频摘要 — 长视频一键总结：[点此访问](https://github.com/huanweide/video-brief)
-- 🖥️ 总览 — 作者全部开源项目集散：[点此访问](https://github.com/huanweide/family-showcase)
-- 🩺 代码健康 — 零依赖多轴静态体检：[点此访问](https://github.com/huanweide/doctors)
+- 🖥️ 总览 — 作者全部开源项目集散：[点此访问](https://github.com/huanweide/huanweide)
+- 🩺 代码健康 — 零依赖多轴静态体检：[点此访问](https://github.com/huanweide/codepulse)
 ## 许可证
 
 [MIT License](LICENSE)
